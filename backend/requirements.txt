@@ -6,3 +6,4 @@ pwdlib
 pydantic
 pydantic-settings
 python-dotenv
+alembic
