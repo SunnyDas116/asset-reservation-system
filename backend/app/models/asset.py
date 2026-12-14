@@ -10,3 +10,7 @@ class Asset(Base):
     description: Mapped[str | None] = mapped_column(Text, nullable=True)
     is_available: Mapped[bool] = mapped_column(default=True, nullable=False)
     
+    
+    
+    
+    
