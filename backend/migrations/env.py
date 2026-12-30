@@ -5,6 +5,7 @@ from sqlalchemy import pool
 from app.database import Base
 from app.models.asset import Asset
 from app.models.user import User
+from app.models.reservation import Reservation
 from app.core.config import settings
 from alembic import context
 
@@ -69,7 +70,7 @@ def run_migrations_online() -> None:
 
     with connectable.connect() as connection:
         context.configure(
-            connection=connection, target_metadata=target_metadata, compare_type=True
+            connection=connection, target_metadata=target_metadata, compare_type=True, compare_server_default=True
         )
 
         with context.begin_transaction():

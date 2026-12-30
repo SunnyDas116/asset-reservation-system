@@ -8,7 +8,7 @@ class Asset(Base):
     id: Mapped[int] = mapped_column(primary_key=True)
     name: Mapped[str] = mapped_column(String(255), nullable=False)
     description: Mapped[str | None] = mapped_column(Text, nullable=True)
-    is_available: Mapped[bool] = mapped_column(default=True, nullable=False)
+    is_available: Mapped[bool] = mapped_column(default=True, server_default="true", nullable=False)
     
     
     
